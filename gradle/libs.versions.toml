@@ -6,15 +6,14 @@ micronautCore = "4.7.4"
 kotest = "6.1.4"
 junit5 = "5.11.3"
 junitPlatform = "1.11.3"
-graphql-java-extension = "24.0"
+graphql-java-extension = "24.1"
 coroutines = "1.5.2"
 
 [plugins]
 kotlinJvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 micronaut = { id = "io.micronaut.application", version.ref = "micronaut" }
-viaduct-application = { id = "com.airbnb.viaduct.application-gradle-plugin", version.ref = "viaduct" }
-viaduct-module = { id = "com.airbnb.viaduct.module-gradle-plugin", version.ref = "viaduct" }
+viaduct-module = { id = "com.airbnb.viaduct.module-kotlin-gradle-plugin", version.ref = "viaduct" }
 
 [libraries]
 # Common libraries
